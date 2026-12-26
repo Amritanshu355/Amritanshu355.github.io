@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Résumé | Amritanshu Anand</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#041423;color:white;font:16px Arial,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;padding:.85rem max(3vw,calc(50% - 490px));background:#061d2f;border-bottom:1px solid #325872;position:sticky;top:0;z-index:1}
+a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none;border:0;background:none;padding:.8rem .5rem}a:hover,button:hover{text-decoration:underline}a[download]{background:#7edaff;color:#021727;border-radius:.45rem;font-weight:bold;padding:.8rem 1rem}
+main{max-width:980px;margin:1.5rem auto;padding:0 .6rem 2rem}figure{margin:0;overflow:auto}img{display:block;width:100%;background:white}figure.zoom img{width:165%}summary{cursor:pointer;padding:1rem 0}pre{font:1rem/1.6 system-ui;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:560px){nav{font-size:.9rem;gap:.2rem}main{margin:.65rem auto}a[download]{padding:.8rem .5rem}figure.zoom img{width:240%}}
+</style>
+</head>
+<body>
+<nav aria-label="Résumé controls"><a href="index.html">Portfolio</a><button hidden aria-pressed="false">Zoom in</button><a href="Amritanshu-Anand.pdf" download="Amritanshu-Anand.pdf">Download PDF</a></nav>
+<main><figure tabindex="0"><img src="resume.png" alt="Amritanshu Anand’s résumé, one page. A text version follows."></figure>
+<details><summary>Read as text</summary><pre>Amritanshu Anand
+Noida, Uttar Pradesh | +91 70506 18829 | singh.amritanshu355@gmail.com | GitHub | LinkedIn | LeetCode
+
+Computer science student specializing in data science with hands-on experience in Python and TypeScript.
+Builds automated browser and API tests and contributes bug fixes and regression tests to open-source projects.
+
+OPEN-SOURCE CONTRIBUTIONS
+Free Model Aggregator #47 | Merged · API compatibility
+• Preserved the “none” tool choice when converting requests between OpenAI and Anthropic formats so
+callers could disable tool use without removing tool definitions.
+• Added regression tests for disabled, omitted, required and named tool choices. All 37 tests passed.
+blixtrade/pumpfun-dev-checker #9 | Merged · Node.js
+• Fixed the trade history display by appending “ago” only when a timestamp exists. Missing timestamps now
+appear as a single dash instead of “- ago”.
+• Added a regression test for null and missing timestamps. All 10 tests passed on Node.js 18, 20, 22 and 24.
+ORGANIZATIONS
+blixtrade | GitHub organization member and open-source contributor
+PROJECTS
+AI-Powered Test Automation Framework | TypeScript, Playwright, Hugging Face, Docker
+• Built browser tests and REST API checks for response schemas, status codes and data integrity. Configured
+GitHub Actions to run test groups in parallel on pull requests.
+• Implemented a fallback for broken selectors that sends an element description and a limited HTML excerpt
+to a language model, then verifies the suggested selector against the page before retrying.
+Python Honeypot System | Python, Flask, SQLite, sockets, threading
+• Built a multithreaded SSH login simulator for an isolated lab. Recorded concurrent connection attempts in
+SQLite without granting shell access.
+• Created a searchable Flask dashboard to trace repeated login attempts by source IP, review session history
+and identify changes in activity over time.
+TECHNICAL SKILLS
+Languages and markup Python, Java, TypeScript, HTML
+Databases SQLite, SQL (joins, common table expressions (CTEs), window functions)
+Data science pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, Plotly, Streamlit
+Data analytics Data cleaning, feature engineering, exploratory data analysis (EDA), statistical analysis, A/B testing,
+hypothesis testing
+APIs and testing REST APIs, FastAPI, Flask, Playwright, Selenium, Postman
+Development tools Docker, Git, GitHub, GitHub Actions, Jupyter Notebook, VS Code, Google Colab
+
+EDUCATION
+B.Tech in Computer Science Engineering (Data Science)
+Galgotias College of Engineering and Technology, Greater Noida | CGPA 7.7/10
+Diploma in Computer Science Engineering
+Galgotias University, Greater Noida | CGPA 8.59/10
+
+2024 – 2027 (expected)
+2021 – 2024
+
+LEADERSHIP AND CERTIFICATIONS
+TECHNOFEST Coordinator Led team logistics for technical and non-technical events involving 100+
+participants at Galgotias University.
+Oracle certifications Database Programming with SQL · Java Programming</pre></details></main>
+<script>
+const zoom=document.querySelector('button'),page=document.querySelector('figure')
+zoom.hidden=false
+zoom.onclick=()=>{const on=page.classList.toggle('zoom');zoom.textContent=on?'Fit page':'Zoom in';zoom.setAttribute('aria-pressed',String(on))}
+function fallback(){page.hidden=true;zoom.hidden=true;document.querySelector('details').open=true}
+const img=document.querySelector('img')
+img.onerror=fallback
+if(img.complete&&!img.naturalWidth)fallback()
+</script>
+</body></html>
